@@ -1,0 +1,22 @@
+[project]
+name = "dischargex"
+version = "0.1.0"
+description = "Patient Discharge Summary Explainer - translates clinical discharge summaries into plain language"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.40.0",
+    "pydantic>=2.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+dischargex = "dischargex.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
